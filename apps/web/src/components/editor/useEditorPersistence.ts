@@ -808,8 +808,8 @@ export function useEditorPersistence({
     setNotebookUpdatePending(true);
     setSaveState("saving");
 
-    void repository
-      .moveMemo(activeMemo.id, {
+    void api
+      .updateMemo(activeMemo.id, {
         expectedRevision: activeMemo.revision,
         notebookId,
       })
@@ -817,13 +817,9 @@ export function useEditorPersistence({
         if (memoRef.current?.id === data.memo.id) memoRef.current = data.memo;
         await onSaved(data.memo);
         if (memoRef.current?.id !== data.memo.id) return;
-        if (data.queued) {
-          setSaveState("queued");
-          return;
-        }
-        setSaveState((current) => current === "saving" ? "saved" : current);
+        setSaveState("saved");
         window.setTimeout(() => {
-          if (memoRef.current?.id === data.memo.id) setSaveState((current) => current === "saved" ? "idle" : current);
+          if (memoRef.current?.id === data.memo.id) setSaveState("idle");
         }, 1200);
       })
       .catch(() => {
@@ -833,7 +829,7 @@ export function useEditorPersistence({
         setNotebookUpdatePending(false);
         if (memoRef.current?.id === activeMemo.id) setMobileNotebookSheetOpen(false);
       });
-  }, [effectiveReadOnly, memo, memoRef, notebookUpdatePending, onSaved, repository, setMobileNotebookSheetOpen, setSaveState]);
+  }, [effectiveReadOnly, memo, memoRef, notebookUpdatePending, onSaved, setMobileNotebookSheetOpen, setSaveState]);
 
   const handleNotebookChange = useCallback((notebookId: string) => {
     if (!hasUnsavedChanges || saveMutationPending) {

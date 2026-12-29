@@ -249,10 +249,6 @@ const mobileOnlyTranslations = new Map<string, string>([
   ["连接你的自托管笔记空间", "Connect to your self-hosted notes"],
   ["首次登录密码", "Password for first sign-in"],
   ["GitHub 仓库", "GitHub repository"],
-  ["正在完成登录…", "Completing sign-in…"],
-  ["已完成 Google 授权，正在连接你的笔记空间", "Google sign-in verified. Connecting your workspace…"],
-  ["已完成 Apple 授权，正在连接你的笔记空间", "Apple sign-in verified. Connecting your workspace…"],
-  ["已完成 GitHub 授权，正在连接你的笔记空间", "GitHub sign-in verified. Connecting your workspace…"],
   ["操作失败，请稍后再试", "Something went wrong. Please try again."],
   ["正在剪藏文章", "Clipping article"],
   ["正在导入微信聊天记录", "Importing WeChat chat"],
@@ -308,14 +304,6 @@ const mobileOnlyTranslations = new Map<string, string>([
   ["切回应用时识别剪贴板链接", "Detect clipboard links on return"],
   ["开启后，切换回 EdgeEver 时会读取剪贴板中的网页链接并提示剪藏；关闭可避免系统弹出读取剪贴板提示。", "Check the clipboard for a web link and offer to clip it when returning to EdgeEver. Turn off to avoid system clipboard access prompts."],
   ["是否在切回应用时识别剪贴板链接", "Detect clipboard links when returning to the app"],
-  ["外观与语言", "Appearance & Language"],
-  ["浏览与编辑", "Reading & Editing"],
-  ["媒体与存储", "Media & Storage"],
-  ["清理", "Clear"],
-  ["查看父笔记本时，一并列出子笔记本中的笔记。", "Include notes from sub-notebooks when viewing a parent notebook."],
-  ["阅读时轻点正文即可落光标编辑；关闭时需双击或点编辑按钮。", "Tap text in read view to place the cursor and edit; when off, double-tap or use the edit button."],
-  ["切回应用时检测网页链接并提示剪藏；关闭可减少系统读取提示。", "Check for web links to clip when returning to the app; turn off to reduce system prompts."],
-  ["上传前将大图转为 WebP，保留长截图清晰度并跳过小图与动图。", "Convert large images to WebP before upload while preserving long-screenshot clarity and skipping small or animated images."],
 ]);
 
 const mobileOnlyZhTW = new Map<string, string>([
@@ -539,10 +527,6 @@ const mobileOnlyZhTW = new Map<string, string>([
   ["连接你的自托管笔记空间", "連線你的自託管筆記空間"],
   ["首次登录密码", "首次登入密碼"],
   ["GitHub 仓库", "GitHub 倉庫"],
-  ["正在完成登录…", "正在完成登入…"],
-  ["已完成 Google 授权，正在连接你的笔记空间", "已完成 Google 授權，正在連線你的筆記空間"],
-  ["已完成 Apple 授权，正在连接你的笔记空间", "已完成 Apple 授權，正在連線你的筆記空間"],
-  ["已完成 GitHub 授权，正在连接你的笔记空间", "已完成 GitHub 授權，正在連線你的筆記空間"],
   ["操作失败，请稍后再试", "操作失敗，請稍後再試"],
   ["正在剪藏文章", "正在剪藏文章"],
   ["正在提取标题、正文和图片链接…", "正在提取標題、正文和圖片連結…"],
@@ -588,14 +572,6 @@ const mobileOnlyZhTW = new Map<string, string>([
   ["切回应用时识别剪贴板链接", "切回應用時識別剪貼簿連結"],
   ["开启后，切换回 EdgeEver 时会读取剪贴板中的网页链接并提示剪藏；关闭可避免系统弹出读取剪贴板提示。", "開啟後，切換回 EdgeEver 時會讀取剪貼簿中的網頁連結並提示擷取；關閉可避免系統彈出讀取剪貼簿提示。"],
   ["是否在切回应用时识别剪贴板链接", "是否在切回應用時識別剪貼簿連結"],
-  ["外观与语言", "外觀與語言"],
-  ["浏览与编辑", "瀏覽與編輯"],
-  ["媒体与存储", "媒體與儲存"],
-  ["清理", "清理"],
-  ["查看父笔记本时，一并列出子笔记本中的笔记。", "檢視父筆記本時，一併列出子筆記本中的筆記。"],
-  ["阅读时轻点正文即可落光标编辑；关闭时需双击或点编辑按钮。", "閱讀時輕點正文即可落游標編輯；關閉時需雙擊或點編輯按鈕。"],
-  ["切回应用时检测网页链接并提示剪藏；关闭可减少系统读取提示。", "切回應用時偵測網頁連結並提示擷取；關閉可減少系統讀取提示。"],
-  ["上传前将大图转为 WebP，保留长截图清晰度并跳过小图与动图。", "上傳前將大圖轉為 WebP，保留長截圖清晰度並略過小圖與動圖。"],
 ]);
 
 const mobileOnlyJapanese = new Map<string, string>([
@@ -818,10 +794,6 @@ const mobileOnlyJapanese = new Map<string, string>([
   ["连接你的自托管笔记空间", "セルフホストのノートスペースに接続"],
   ["首次登录密码", "初回ログインのパスワード"],
   ["GitHub 仓库", "GitHub リポジトリ"],
-  ["正在完成登录…", "サインインを完了しています…"],
-  ["已完成 Google 授权，正在连接你的笔记空间", "Google 認証が完了しました。ノートスペースに接続しています"],
-  ["已完成 Apple 授权，正在连接你的笔记空间", "Apple 認証が完了しました。ノートスペースに接続しています"],
-  ["已完成 GitHub 授权，正在连接你的笔记空间", "GitHub 認証が完了しました。ノートスペースに接続しています"],
   ["操作失败，请稍后再试", "操作に失敗しました。しばらくしてから再試行してください。"],
   ["正在剪藏文章", "記事を取り込んでいます"],
   ["正在提取标题、正文和图片链接…", "タイトル、本文、画像リンクを抽出しています…"],
@@ -867,14 +839,6 @@ const mobileOnlyJapanese = new Map<string, string>([
   ["切回应用时识别剪贴板链接", "アプリ復帰時にクリップボードのリンクを検出"],
   ["开启后，切换回 EdgeEver 时会读取剪贴板中的网页链接并提示剪藏；关闭可避免系统弹出读取剪贴板提示。", "有効にすると、EdgeEver に戻ったときにクリップボードのウェブリンクを読み取って取り込みを提案します。オフにするとシステムのクリップボード読み取り通知を避けられます。"],
   ["是否在切回应用时识别剪贴板链接", "アプリ復帰時にクリップボードのリンクを検出するかどうか"],
-  ["外观与语言", "外観と言語"],
-  ["浏览与编辑", "閲覧と編集"],
-  ["媒体与存储", "メディアとストレージ"],
-  ["清理", "消去"],
-  ["查看父笔记本时，一并列出子笔记本中的笔记。", "親ノートブックを開くとき、サブノートブックのノートもあわせて表示します。"],
-  ["阅读时轻点正文即可落光标编辑；关闭时需双击或点编辑按钮。", "閲覧中に本文をタップしてすぐ編集できます。オフの場合はダブルタップか編集ボタンを使います。"],
-  ["切回应用时检测网页链接并提示剪藏；关闭可减少系统读取提示。", "アプリ復帰時にウェブリンクを検出して取り込みを提案します。オフにすると読み取り通知を抑えられます。"],
-  ["上传前将大图转为 WebP，保留长截图清晰度并跳过小图与动图。", "アップロード前に大きな画像を WebP に変換し、縦長スクショの鮮明さを保ちつつ小さい画像や動画像は除外します。"],
 ]);
 
 const mobileOnlyPolish = new Map<string, string>([
@@ -1097,10 +1061,6 @@ const mobileOnlyPolish = new Map<string, string>([
   ["连接你的自托管笔记空间", "Połącz się ze swoimi samodzielnie hostowanymi notatkami"],
   ["首次登录密码", "Hasło do pierwszego logowania"],
   ["GitHub 仓库", "Repozytorium GitHub"],
-  ["正在完成登录…", "Kończenie logowania…"],
-  ["已完成 Google 授权，正在连接你的笔记空间", "Autoryzacja Google zakończona. Łączenie z przestrzenią notatek…"],
-  ["已完成 Apple 授权，正在连接你的笔记空间", "Autoryzacja Apple zakończona. Łączenie z przestrzenią notatek…"],
-  ["已完成 GitHub 授权，正在连接你的笔记空间", "Autoryzacja GitHub zakończona. Łączenie z przestrzenią notatek…"],
   ["操作失败，请稍后再试", "Coś poszło nie tak. Spróbuj ponownie."],
   ["正在剪藏文章", "Zapisywanie artykułu"],
   ["正在提取标题、正文和图片链接…", "Wyodrębnianie tytułu, treści i linków do obrazów…"],
@@ -1146,14 +1106,6 @@ const mobileOnlyPolish = new Map<string, string>([
   ["切回应用时识别剪贴板链接", "Wykrywaj linki ze schowka po powrocie"],
   ["开启后，切换回 EdgeEver 时会读取剪贴板中的网页链接并提示剪藏；关闭可避免系统弹出读取剪贴板提示。", "Po włączeniu EdgeEver sprawdzi schowek po powrocie do aplikacji i zaproponuje zapisanie linku. Wyłącz, aby uniknąć komunikatów systemu o odczycie schowka."],
   ["是否在切回应用时识别剪贴板链接", "Czy wykrywać linki ze schowka po powrocie do aplikacji"],
-  ["外观与语言", "Wygląd i język"],
-  ["浏览与编辑", "Czytanie i edycja"],
-  ["媒体与存储", "Multimedia i pamięć"],
-  ["清理", "Wyczyść"],
-  ["查看父笔记本时，一并列出子笔记本中的笔记。", "Wyświetlaj też notatki z podnotatników podczas przeglądania notatnika nadrzędnego."],
-  ["阅读时轻点正文即可落光标编辑；关闭时需双击或点编辑按钮。", "Dotknij treści w widoku czytania, aby zacząć edycję; po wyłączeniu użyj podwójnego dotknięcia lub przycisku edycji."],
-  ["切回应用时检测网页链接并提示剪藏；关闭可减少系统读取提示。", "Wykrywaj linki do zapisania po powrocie do aplikacji; wyłącz, aby ograniczyć komunikaty systemowe."],
-  ["上传前将大图转为 WebP，保留长截图清晰度并跳过小图与动图。", "Konwertuj duże obrazy do WebP przed przesłaniem, zachowując ostrość długich zrzutów ekranu i pomijając małe lub animowane obrazy."],
 ]);
 
 const flattenStrings = (value: unknown, prefix = "", output = new Map<string, string>()) => {

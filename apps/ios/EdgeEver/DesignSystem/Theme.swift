@@ -26,7 +26,6 @@ enum AppTheme {
     static let muted = Color(light: 0x94A3B8, dark: 0x949598)
     static let slate = Color(light: 0x475569, dark: 0xDDDDDF)
     static let filterActive = Color(light: 0x334155, dark: 0x484A4C)
-    static let switchTint = Color(light: 0x334155, dark: 0x64748B)
 
     // Brand
     static let accent = Color(light: 0x059669, dark: 0x82AB97)
@@ -67,8 +66,8 @@ enum AppTheme {
     static let notebookTitleFont = Font.system(size: 17, weight: .bold)
     static let memoTitleFont = Font.system(size: 16, weight: .bold)
     static let memoExcerptFont = Font.system(size: 14)
-    static let memoDateFont = Font.system(size: 11, weight: .regular)
-    static let tagFont = Font.system(size: 11, weight: .regular)
+    static let memoDateFont = Font.system(size: 12, weight: .medium)
+    static let tagFont = Font.system(size: 12, weight: .medium)
     static let searchFont = Font.system(size: 14)
     static let bottomNavFont = Font.system(size: 11, weight: .bold)
 
